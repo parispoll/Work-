@@ -1,0 +1,9 @@
+nodes=38547 nnz=618158 u=10
+P mass=1.000000000000 unconverged=0
+beta max absolute error=0.00012207031; max reference magnitude=26.967773
+beta max absolute error / max reference magnitude=4.5265254e-06
+attraction max absolute error=4.114074e-11; normalized error=1.2880127e-05
+Barnes-Hut theta=0.5 Z=73749885.2387 Z relative error=0.0050681191; repulsion normalized error=0.0076345517
+gradient max absolute error=1.0525281e-07; normalized error=0.0068784915
+TIMING,0.330095132,0.004986433,0.011508209,0.000279823,0.391917802,0.000098101,0.000072772
+EXACT,3.179381607,0.403803935,7.8735776,0.0051544781,0.0077324043
